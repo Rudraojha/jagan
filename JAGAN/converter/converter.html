@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Converter</title>
+  <link rel="stylesheet" href="converter.css">
+  <script src="converter.js"></script>
+</head>
+<body>
+
+  <!-- Weight Converter -->
+  <div class="converter">
+    <h2>Weight Converter</h2>
+    <label for="kg">Kilograms:</label>
+    <input type="number" id="kg" placeholder="Enter Kilograms">
+    <button onclick="convertWeight()">Convert</button>
+    <div class="result" id="weightResult"></div>
+  </div>
+
+  <!-- Distance Converter -->
+  <div class="converter">
+    <h2>Distance Converter</h2>
+    <label for="km">Kilometers:</label>
+    <input type="number" id="km" placeholder="Enter Kilometers">
+    <button onclick="convertDistance()">Convert</button>
+    <div class="result" id="distanceResult"></div>
+  </div>
+
+</body>
+</html>
